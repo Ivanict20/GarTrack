@@ -1,0 +1,61 @@
+<!-- ═══ SIDEBAR PARTIAL ═══ -->
+<!-- Include this inside <body> before <main> -->
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M21 8V20a1 1 0 01-1 1H4a1 1 0 01-1-1V8"/><path d="M23 3H1l3 5h16l3-5z"/><line x1="12" y1="12" x2="12" y2="17"/></svg>
+    </div>
+    <div>
+      <div class="logo-text">InvTrack</div>
+      <div class="logo-sub">Management System</div>
+    </div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Overview</div>
+    <div class="nav-item active" onclick="nav('dashboard',this)">
+      <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      Dashboard
+    </div>
+    <div class="nav-item" onclick="nav('value',this)">
+      <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+      Inventory Value
+    </div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Inventory</div>
+    <div class="nav-item" onclick="nav('view',this)" data-page="view">
+      <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="12" y2="16"/></svg>
+      View Inventory
+    </div>
+    <div class="nav-item" onclick="nav('add',this)" data-page="add">
+      <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+      Add Product
+    </div>
+    <div class="nav-item" onclick="nav('update',this)">
+      <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+      Update Stock
+    </div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Alerts</div>
+    <div class="nav-item" onclick="nav('alerts',this)" data-page="alerts">
+      <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+      Low Stock Alerts
+      <span class="nav-badge" id="alert-count">0</span>
+    </div>
+  </div>
+
+  <div class="sidebar-footer">
+    <div class="user-chip">
+      <div class="user-av">GG</div>
+      <div>
+        <div class="user-name">Garcia, G.</div>
+        <div class="user-role">Inventory Admin</div>
+      </div>
+    </div>
+  </div>
+</aside>

@@ -1,0 +1,54 @@
+<!-- ═══ VIEW INVENTORY PAGE PARTIAL ═══ -->
+<!-- This is the content of #page-view in index.html -->
+
+<div class="page" id="page-view">
+  <div class="filter-bar">
+    <div class="search-wrap">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input class="search-input" type="text" id="search-input"
+             placeholder="Search name, SKU, supplier..." oninput="renderInventory()">
+    </div>
+    <select id="cat-filter" style="min-width:150px" onchange="renderInventory()">
+      <option value="">All Categories</option>
+    </select>
+    <select id="status-filter" style="min-width:130px" onchange="renderInventory()">
+      <option value="">All Status</option>
+      <option value="ok">In Stock</option>
+      <option value="low">Low Stock</option>
+      <option value="out">Out of Stock</option>
+    </select>
+    <select id="sort-filter" style="min-width:130px" onchange="renderInventory()">
+      <option value="name">Sort: Name</option>
+      <option value="qty-asc">Sort: Qty ↑</option>
+      <option value="qty-desc">Sort: Qty ↓</option>
+      <option value="price">Sort: Price ↓</option>
+      <option value="value">Sort: Value ↓</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Product Inventory</div>
+      <span style="font-size:12.5px;color:var(--muted)" id="inv-count"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:28%">Product</th>
+            <th style="width:14%">Category</th>
+            <th style="width:11%">SKU</th>
+            <th style="width:10%">Price</th>
+            <th style="width:14%">Qty / Threshold</th>
+            <th style="width:10%">Value</th>
+            <th style="width:8%">Status</th>
+            <th style="width:5%"></th>
+          </tr>
+        </thead>
+        <tbody id="inv-table"></tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<!-- ═══ UPDATE STOCK PAGE PARTIAL ═══ -->
+<!-- This is the content of #page-update in index.html -->
+
+<div class="page" id="page-update">
+  <div class="filter-bar">
+    <div class="search-wrap">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input class="search-input" type="text" id="update-search"
+             placeholder="Filter products..." oninput="renderUpdate()">
+    </div>
+    <select id="update-cat" onchange="renderUpdate()" style="min-width:150px">
+      <option value="">All Categories</option>
+    </select>
+  </div>
+  <div class="update-grid" id="update-grid"></div>
+</div>

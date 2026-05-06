@@ -1,0 +1,59 @@
+<!-- ═══ INVENTORY VALUE PAGE PARTIAL ═══ -->
+<!-- This is the content of #page-value in index.html -->
+
+<div class="page" id="page-value">
+  <div class="stats-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:24px">
+    <div class="stat-card blue">
+      <div class="stat-icon blue">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+        </svg>
+      </div>
+      <div class="stat-label">Total Inventory Value</div>
+      <div class="stat-val" id="v-total">—</div>
+      <div class="stat-sub">across all products</div>
+    </div>
+    <div class="stat-card green">
+      <div class="stat-icon green">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+        </svg>
+      </div>
+      <div class="stat-label">Avg Product Value</div>
+      <div class="stat-val" id="v-avg">—</div>
+      <div class="stat-sub">per SKU</div>
+    </div>
+    <div class="stat-card amber">
+      <div class="stat-icon amber">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+        </svg>
+      </div>
+      <div class="stat-label">Highest Value Item</div>
+      <div class="stat-val" id="v-top" style="font-size:16px;margin-top:4px">—</div>
+      <div class="stat-sub" id="v-top-val">—</div>
+    </div>
+  </div>
+
+  <div class="value-grid">
+    <div class="card">
+      <div class="card-header"><div class="card-title">Value by Category</div></div>
+      <div class="card-body" id="value-cats"></div>
+    </div>
+    <div class="card">
+      <div class="card-header"><div class="card-title">Top 5 by Value</div></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Qty</th>
+              <th style="text-align:right">Value</th>
+            </tr>
+          </thead>
+          <tbody id="value-table"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
